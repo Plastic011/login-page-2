@@ -1,11 +1,5 @@
 import { useState } from "react";
-import {
-  FiMail,
-  FiLock,
-  FiUser,
-  FiEye,
-  FiEyeOff,
-} from "react-icons/fi";
+import { FiMail, FiLock, FiUser, FiEye, FiEyeOff,} from "react-icons/fi";
 import { FaGoogle, FaFacebookF, FaGithub } from "react-icons/fa";
 import "./App.css";
 
@@ -130,7 +124,6 @@ export default function App() {
           </form>
         </div>
 
-        {/* Overlay */}
         <div className="overlay-container">
           <div className="overlay">
             <div className="overlay-panel overlay-left">
